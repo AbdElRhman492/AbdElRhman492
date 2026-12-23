@@ -1,48 +1,60 @@
-# 👋 Hello! I'm Abdelrhman Nasr Uldin
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Abdelrhman Nasr Uldin, full-stack developer in Egypt. The chart shows every week of GitHub contributions since 2022: quiet at first, then rising sharply through 2025 and 2026.">
+  </picture>
+</p>
 
-[![GitHub Badge](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/AbdElRhman492) 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/abd-ul-rhman-nasr-3b9304232) 
-[![Profile Views](https://komarev.com/ghpvc/?username=abdelrhman492&style=for-the-badge)](https://komarev.com/ghpvc/?username=abdelrhman492&style=for-the-badge)
+<a href="mailto:bodynasr492@gmail.com"><img src="assets/button-email.svg" height="38" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/abd-ul-rhman-nasr-3b9304232"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn"></a>
 
-## 👨‍💻 About Me
+I build web products from end to end: the database, the API, the screens, and the server they run on. These days that means **NaddaraOS**, the system optical shops use to run their day, and **NasrStudio**, an open-source tool that turns an app into a video course. Before that I co-founded **Eduvalu**, a learning platform that grew past 60,000 students.
 
-I am a passionate developer with experience in:
-- **Languages**: PHP, JavaScript, HTML, CSS
-- **Frameworks**: Laravel, Next.js
-- **Styling**: Bootstrap, Tailwind CSS
-- **Database**: MySQL
+I study computer science at Sadat Academy in Cairo, and I teach web development to other students there.
 
-I enjoy creating intuitive and dynamic web applications. Currently, I am focused on enhancing my skills in full-stack development and UI/UX design.
+## What I've built
 
-## 📈 My Projects
+<a href="https://naddaraos.com"><img src="assets/naddaraos.webp" width="100%" alt="The NaddaraOS dashboard in Arabic, filled with sample data"></a>
 
-### 1. [Educational Platform](https://www.eduvalu.com)
-- **Description**: An interactive platform for users to buy lessons and courses.
-- **Tech Stack**: Laravel, Next.js
-- **Features**: Course sales, teacher dashboards, student management.
+**[NaddaraOS](https://naddaraos.com)** runs an optical shop from one place: orders, eye tests, the lab, stock, insurance and accounts. Every shop gets its own address and its own data, and the staff can work in Arabic or English. It has been live since September 2026, with more than 3,500 automated tests on the shop app alone.<br>
+<sub>Laravel, PHP, MySQL, Redis, Next.js, TypeScript, Docker</sub>
 
-## 🛠️ Technologies & Tools
-![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=flat&logo=php) 
-![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql) 
-![Laravel](https://img.shields.io/badge/Laravel-11.x-E74430?style=flat&logo=laravel) 
-![Next.js](https://img.shields.io/badge/Next.js-14.x-000000?style=flat&logo=nextdotjs) 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.x-7952B3?style=flat&logo=bootstrap) 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2.2-06B6D4?style=flat&logo=tailwindcss) 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat&logo=javascript) 
+<br>
 
-## 🌱 I'm Currently Learning
-- Advanced PHP and frameworks (Laravel)
-- UI/UX design principles
+<a href="https://github.com/AbdElRhman492/NasrStudio"><img src="assets/nasrstudio.webp" width="100%" alt="NasrStudio: your app, as a video course"></a>
 
-## 📫 How to Reach Me
-- **Email**: [bodynasr492@gmail.com](mailto:bodynasr492@gmail.com)
-- **LinkedIn**: [Abd Ul Rhman Nasr](https://www.linkedin.com/in/abd-ul-rhman-nasr-3b9304232)
+**[NasrStudio](https://github.com/AbdElRhman492/NasrStudio)** makes the tutorial videos nobody has time to record. Your coding agent studies the app, the studio checks every claim against the code, films the real screens and renders the episodes in Arabic or English. When the code changes, it tells you which episodes are out of date. Free and open source.<br>
+<sub>TypeScript, Remotion, Playwright</sub>
 
+<br>
 
-## ⚡ WakaTime Stats
-[![wakatime](https://wakatime.com/badge/user/22a3dcfa-9b04-42e5-84d5-701b0af64783.svg)](https://wakatime.com/@22a3dcfa-9b04-42e5-84d5-701b0af64783) <br>
-[![Wakatime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=abdelrhman&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+<img src="assets/eduvalu.webp" width="100%" alt="The Eduvalu course list in Arabic, filled with sample courses">
 
-## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdElRhman492&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdElRhman492&layout=compact&theme=radical)
+**Eduvalu** brought courses, homework and exams to school students in Egypt. I co-founded it, took it from an idea to production in four months, and rebuilt its backend in Laravel, including accounting, reports and the teachers' dashboards. I have since moved on; the picture is the version I worked on.<br>
+<sub>Laravel, PHP, MySQL, Next.js, TypeScript</sub>
+
+## In numbers
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg">
+    <img src="assets/years-light.svg" width="405" alt="Bar chart of GitHub contributions by year, from 77 in 2022 to more than 4,000 in 2026">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img src="assets/languages-light.svg" width="405" alt="Bar chart of hours by language. PHP comes first, then TypeScript, JavaScript, Sass and HTML">
+  </picture>
+</p>
+
+Most of my work is in private repositories, so the usual stats cards miss it. These charts count all of it and redraw themselves every week. The hours come from [WakaTime](https://wakatime.com/@22a3dcfa-9b04-42e5-84d5-701b0af64783).
+
+## What I work with
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" alt="PHP, Laravel, MySQL, Redis, TypeScript, React, Next.js, Tailwind CSS, Docker, nginx, Linux and Git">
+  </picture>
+</p>
+
+![Profile views](https://komarev.com/ghpvc/?username=abdelrhman492&style=flat&color=3451e6)
