@@ -214,4 +214,5 @@ for (const [name, t] of Object.entries(THEMES)) {
 }
 await writeFile(at('../assets/button-email.svg'), button('Email me', 104, font))
 await writeFile(at('../assets/button-linkedin.svg'), button('LinkedIn', 104, font))
+await writeFile(at('../assets/button-facebook.svg'), button('Facebook', 108, font))
 console.log(`Drawn from the numbers of ${data.date}.`)
