@@ -212,7 +212,7 @@ for (const [name, t] of Object.entries(THEMES)) {
   await writeFile(at(`../assets/years-${name}.svg`), byYear(data, t, font))
   await writeFile(at(`../assets/languages-${name}.svg`), byLanguage(data, t, font))
 }
-await writeFile(at('../assets/button-email.svg'), button('Email me', 104, font))
-await writeFile(at('../assets/button-linkedin.svg'), button('LinkedIn', 104, font))
-await writeFile(at('../assets/button-facebook.svg'), button('Facebook', 108, font))
+await writeFile(at('../assets/button-email.svg'), button('Email me', 92, font))
+await writeFile(at('../assets/button-linkedin.svg'), button('LinkedIn', 90, font))
+await writeFile(at('../assets/button-facebook.svg'), button('Facebook', 96, font))
 console.log(`Drawn from the numbers of ${data.date}.`)
