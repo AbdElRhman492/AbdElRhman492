@@ -81,22 +81,62 @@ const THEMES = {
   dark: { ink: '#f0f6fc', soft: '#9198a1', line: '#3d444d', mark: '#ffb95e' },
 }
 
-function stats(data, t) {
-  const items = [
-    [n(data.days.reduce((s, [, c]) => s + c, 0)), `contributions since ${FIRST_YEAR}`],
-    [n(data.lastYear), 'in the last 12 months'],
-    [n(data.hours.total), 'hours of coding'],
-  ]
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" height="92" viewBox="0 0 560 92" role="img" aria-label="${items.map(([v, k]) => `${v} ${k}`).join(', ')}">
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="middle">
-${items
-  .map(([v, k], i) => `<text x="${94 + i * 186}" y="44" font-size="32" font-weight="700" fill="${i === 1 ? t.mark : t.ink}">${v}</text><text x="${94 + i * 186}" y="70" font-size="14" fill="${t.soft}">${k}</text>`)
-  .join('\n')}
-</g><path stroke="${t.line}" d="M187 14v64M373 14v64"/></svg>
+const FONT = `font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"`
+const r = (v) => Math.round(v * 10) / 10
+// On a phone the picture shrinks, so its words grow.
+const PHONE = '<style>.x{font-size:13px}.y{font-size:15px}@media (max-width:420px){.x,.y{font-size:21px}.t{font-size:23px}.odd{display:none}}</style>'
+
+// One point per week, for the last 52 weeks.
+function activity(data, t) {
+  const days = data.days.slice(-364)
+  const weeks = Array.from({ length: 52 }, (_, i) => days.slice(i * 7, i * 7 + 7))
+  const sums = weeks.map((w) => w.reduce((s, [, c]) => s + c, 0))
+  const top = Math.max(...sums), X = 4, W = 552, BASE = 170, TALL = 112
+  const at = sums.map((v, i) => [r(X + (i * W) / 51), r(BASE - (v / top) * TALL)])
+  const line = at.map(([x, y], i) => {
+    if (!i) return `M${x} ${y}`
+    const mid = r((at[i - 1][0] + x) / 2)
+    return `C${mid} ${at[i - 1][1]} ${mid} ${y} ${x} ${y}`
+  }).join('')
+  const peak = sums.indexOf(top)
+  const names = weeks.map((w, i) => {
+    const first = w.find(([d]) => d.endsWith('-01'))
+    if (!first || at[i][0] > 535 || at[i][0] < 14) return ''
+    return `<text class="x${Number(first[0].slice(5, 7)) % 2 ? '' : ' odd'}" x="${at[i][0]}" y="194" fill="${t.soft}" text-anchor="middle">${new Date(first[0]).toLocaleString('en-US', { month: 'short', timeZone: 'UTC' })}</text>`
+  }).join('')
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" viewBox="0 0 560 202" role="img" aria-label="${n(data.lastYear)} contributions in the last 12 months. The busiest week had ${n(top)}.">
+<defs><linearGradient id="g" x2="0" y2="1"><stop offset="0" stop-color="${t.mark}" stop-opacity=".38"/><stop offset="1" stop-color="${t.mark}" stop-opacity="0"/></linearGradient></defs>
+${PHONE}<g ${FONT}><text class="t" x="4" y="24" font-size="17" font-weight="600" fill="${t.ink}">${n(data.lastYear)} contributions in the last 12 months</text>
+<path stroke="${t.line}" d="M4 ${BASE + 0.5}H556"/><path fill="url(#g)" d="${line}L556 ${BASE}L4 ${BASE}z"/>
+<path fill="none" stroke="${t.mark}" stroke-width="2.5" stroke-linejoin="round" d="${line}"/>
+<circle cx="${at[peak][0]}" cy="${at[peak][1]}" r="4.5" fill="${t.mark}"/><text x="${at[peak][0] - 10}" y="${at[peak][1] + 4}" class="x" text-anchor="end" font-weight="600" fill="${t.ink}">${n(top)} in one week</text>${names}</g></svg>
+`
+}
+
+// WakaTime also counts notes, settings and lock files. These are the languages, in GitHub's own colours.
+const COLOURS = { PHP: '#777bb4', TypeScript: '#3178c6', JavaScript: '#f1e05a', Sass: '#cc6699', HTML: '#e34c26', 'C++': '#f34b7d', Python: '#3572a5', CSS: '#8f5fd0', Dart: '#00b4ab' }
+
+function languages(data, t) {
+  const list = data.hours.languages.filter(([name, v]) => COLOURS[name] && v).slice(0, 6)
+  const sum = list.reduce((s, [, v]) => s + v, 0)
+  let x = 4
+  const bars = list.map(([name, v]) => {
+    const w = (v / sum) * 552
+    const bar = `<rect x="${r(x)}" y="40" width="${r(w - 2)}" height="12" fill="${COLOURS[name]}"/>`
+    x += w
+    return bar
+  }).join('')
+  const names = list.map(([name, v], i) => `<circle cx="${10 + (i % 3) * 190}" cy="${80 + Math.floor(i / 3) * 32}" r="5.5" fill="${COLOURS[name]}"/><text class="y" x="${22 + (i % 3) * 190}" y="${85 + Math.floor(i / 3) * 32}" fill="${t.ink}">${name} <tspan fill="${t.soft}">${n(v)} h</tspan></text>`).join('')
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" viewBox="0 0 560 126" role="img" aria-label="Hours by language: ${list.map(([l, v]) => `${l} ${n(v)}`).join(', ')}.">
+${PHONE}<g ${FONT}><text class="t" x="4" y="24" font-size="17" font-weight="600" fill="${t.ink}">Hours by language</text>
+<clipPath id="c"><rect x="4" y="40" width="550" height="12" rx="6"/></clipPath><g clip-path="url(#c)">${bars}</g>${names}</g></svg>
 `
 }
 
 const data = await load()
 await writeFile(at('../assets/banner.svg'), scene(data))
-for (const [name, t] of Object.entries(THEMES)) await writeFile(at(`../assets/stats-${name}.svg`), stats(data, t))
+for (const [name, t] of Object.entries(THEMES)) {
+  await writeFile(at(`../assets/activity-${name}.svg`), activity(data, t))
+  await writeFile(at(`../assets/languages-${name}.svg`), languages(data, t))
+}
 console.log(`Drawn from the numbers of ${data.date}.`)
