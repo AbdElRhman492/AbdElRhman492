@@ -1,61 +1,67 @@
-<p>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Night over the Nile in Cairo. A developer works on a rooftop next to a cat.">
+</p>
+
+<h3 align="center">Hi, I'm Abdelrhman 👋 Full-stack developer from Egypt</h3>
+
+---
+
+I build web apps from the database to the screen, and I run the servers they live on.
+
+- 👓 Building **[NaddaraOS](https://naddaraos.com)**, a system that runs optical shops
+- 🎬 Made **[NasrStudio](https://github.com/AbdElRhman492/NasrStudio)**, an open-source tool that turns your app into a video course
+- 🎓 Co-founded **Eduvalu**, a learning platform that passed 150,000 students
+- 💻 Third-year computer science student at Sadat Academy, teaching programming in student activities
+
+---
+
+### 🛠 Tech stack
+
+**🎨 Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+
+**⚙️ Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+
+**☁️ Servers & tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat&logo=remotion&logoColor=white)
+
+---
+
+### 📈 Stats
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Abdelrhman Nasr Uldin, full-stack developer in Egypt. The chart shows every week of GitHub contributions since 2022: quiet at first, then rising sharply through 2025 and 2026.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" alt="Contributions since 2022, contributions in the last 12 months, and hours of coding">
   </picture>
 </p>
 
-<a href="mailto:bodynasr492@gmail.com"><img src="assets/button-email.svg" height="38" alt="Email me"></a>
-<a href="https://www.linkedin.com/in/abdo492"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn"></a>
-<a href="https://www.facebook.com/abdo492"><img src="assets/button-facebook.svg" height="38" alt="Facebook"></a>
+---
 
-I build web products from end to end: the database, the API, the screens, and the server they run on. These days that means **NaddaraOS**, the system optical shops use to run their day, and **NasrStudio**, an open-source tool that turns an app into a video course. Before that I co-founded **Eduvalu**, a learning platform that grew past 150,000 students.
+### 📫 Let's talk
 
-I am a third-year computer science student at Sadat Academy in Cairo, and I teach programming in student activities.
-
-## What I've built
-
-<a href="https://naddaraos.com"><img src="assets/naddaraos.webp" width="100%" alt="The NaddaraOS dashboard in Arabic, filled with sample data"></a>
-
-**[NaddaraOS](https://naddaraos.com)** runs an optical shop from one place: orders, eye tests, the lab, stock, insurance and accounts. Every shop gets its own address and its own data, and the staff can work in Arabic or English. It has been live since September 2026, with more than 3,500 automated tests on the shop app alone.<br>
-<sub>Laravel, PHP, MySQL, Redis, Next.js, TypeScript, Docker</sub>
-
-<br>
-
-<a href="https://github.com/AbdElRhman492/NasrStudio"><img src="assets/nasrstudio.webp" width="100%" alt="NasrStudio: your app, as a video course"></a>
-
-**[NasrStudio](https://github.com/AbdElRhman492/NasrStudio)** makes the tutorial videos nobody has time to record. Your coding agent studies the app, the studio checks every claim against the code, films the real screens and renders the episodes in Arabic or English. When the code changes, it tells you which episodes are out of date. Free and open source.<br>
-<sub>TypeScript, Remotion, Playwright</sub>
-
-<br>
-
-<img src="assets/eduvalu.webp" width="100%" alt="The Eduvalu course list in Arabic, filled with sample courses">
-
-**Eduvalu** brought courses, homework and exams to school students in Egypt. I co-founded it and worked on it for two years: from an idea to production in the first four months, then a rebuilt Laravel backend with accounting, reports and teachers' dashboards. It had passed 150,000 students when I moved on. The picture is the version I worked on.<br>
-<sub>Laravel, PHP, MySQL, Next.js, TypeScript</sub>
-
-## In numbers
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg">
-    <img src="assets/years-light.svg" width="405" alt="Bar chart of GitHub contributions by year, from 77 in 2022 to more than 4,000 in 2026">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-    <img src="assets/languages-light.svg" width="405" alt="Bar chart of hours by language. PHP comes first, then TypeScript, JavaScript, Sass and HTML">
-  </picture>
+<p align="center">
+  <a href="mailto:bodynasr492@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/abdo492"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/abdo492"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 </p>
-
-Most of my work is in private repositories, so the usual stats cards miss it. These charts count all of it and redraw themselves every week. The hours come from [WakaTime](https://wakatime.com/@22a3dcfa-9b04-42e5-84d5-701b0af64783).
-
-## What I work with
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" alt="PHP, Laravel, MySQL, Redis, TypeScript, React, Next.js, Tailwind CSS, Docker, nginx, Linux and Git">
-  </picture>
-</p>
-
-![Profile views](https://komarev.com/ghpvc/?username=abdelrhman492&style=flat&color=3451e6)
